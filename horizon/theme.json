@@ -1,0 +1,9 @@
+{
+  "slug": "horizon",
+  "name": "Horizon",
+  "description": "Split-screen booking — dark branded panel with electric blue accents and a clean checkout column.",
+  "version": "1.0.0",
+  "provides": ["booking-form", "booking-status", "style"],
+  "screenshot": "screenshot.svg",
+  "tags": ["premium"]
+}

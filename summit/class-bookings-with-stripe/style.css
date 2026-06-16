@@ -1,0 +1,281 @@
+/**
+ * Summit — immersive alpine glass card
+ */
+
+body.clasbpro-preview-embed:has(.cbfs-summit) {
+	padding: 0;
+	background: #0f172a;
+}
+
+.cbfs-summit.cbfs-form--layout-modern,
+.cbfs-summit.cbfs-status--layout-modern {
+	--cbfs-summit-ink: #0f172a;
+	--cbfs-summit-slate: #334155;
+	--cbfs-summit-accent: #0ea5e9;
+	--cbfs-summit-accent-dark: #0284c7;
+	--cbfs-summit-glass: rgba(255, 255, 255, 0.82);
+	--cbfs-summit-border: rgba(255, 255, 255, 0.45);
+
+	position: relative;
+	width: 100%;
+	max-width: none;
+	min-height: 100vh;
+	margin: 0;
+	padding: 0;
+	background: #0f172a;
+	font-family: 'Source Sans 3', system-ui, sans-serif;
+	color: var(--cbfs-summit-ink);
+	overflow: hidden;
+}
+
+.cbfs-summit__backdrop {
+	position: absolute;
+	inset: 0;
+	z-index: 0;
+	overflow: hidden;
+}
+
+.cbfs-summit__backdrop::after {
+	content: '';
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, rgba(15, 23, 42, 0.25) 0%, rgba(15, 23, 42, 0.65) 100%);
+}
+
+.cbfs-summit__backdrop-img {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	object-position: center;
+}
+
+.cbfs-summit__panel-wrap {
+	position: relative;
+	z-index: 1;
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: clamp(24px, 5vw, 48px) 20px;
+}
+
+.cbfs-summit__glass {
+	width: 100%;
+	max-width: 520px;
+	padding: clamp(24px, 4vw, 36px);
+	background: var(--cbfs-summit-glass);
+	border: 1px solid var(--cbfs-summit-border);
+	border-radius: 20px;
+	backdrop-filter: blur(16px);
+	-webkit-backdrop-filter: blur(16px);
+	box-shadow: 0 24px 64px rgba(15, 23, 42, 0.35);
+	animation: cbfs-summit-rise 0.6s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.cbfs-summit__glass {
+		animation: none;
+	}
+}
+
+@keyframes cbfs-summit-rise {
+	from {
+		opacity: 0;
+		transform: translateY(18px) scale(0.98);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0) scale(1);
+	}
+}
+
+.cbfs-summit__kicker {
+	margin: 0 0 6px;
+	font-family: 'Outfit', system-ui, sans-serif;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	color: var(--cbfs-summit-accent);
+}
+
+.cbfs-summit__title {
+	margin: 0 0 8px;
+	font-family: 'Outfit', system-ui, sans-serif;
+	font-size: clamp(1.5rem, 4vw, 2rem);
+	font-weight: 700;
+	line-height: 1.15;
+	color: var(--cbfs-summit-ink);
+}
+
+.cbfs-summit__meta {
+	margin: 0 0 20px;
+	font-size: 0.95rem;
+	color: var(--cbfs-summit-slate);
+	line-height: 1.5;
+}
+
+.cbfs-summit__section {
+	margin-bottom: 20px;
+}
+
+.cbfs-summit__section-title {
+	margin: 0 0 12px;
+	font-family: 'Outfit', system-ui, sans-serif;
+	font-size: 0.78rem;
+	font-weight: 700;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--cbfs-summit-slate);
+}
+
+.cbfs-summit__grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 14px;
+}
+
+.cbfs-summit__section > .cbfs-form__row + .cbfs-form__row {
+	margin-top: 14px;
+}
+
+.cbfs-summit .cbfs-form__label {
+	font-size: 0.82rem;
+	font-weight: 600;
+	color: var(--cbfs-summit-slate);
+}
+
+.cbfs-summit .cbfs-form__input,
+.cbfs-summit .cbfs-form__select {
+	width: 100%;
+	background: rgba(255, 255, 255, 0.9);
+	border: 1px solid rgba(15, 23, 42, 0.12);
+	border-radius: 10px;
+	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cbfs-summit .cbfs-form__input:focus,
+.cbfs-summit .cbfs-form__select:focus {
+	border-color: var(--cbfs-summit-accent);
+	box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
+	outline: none;
+}
+
+.cbfs-summit__trust {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	margin: 8px 0 16px;
+	padding: 8px 14px;
+	background: rgba(14, 165, 233, 0.1);
+	border-radius: 999px;
+	font-size: 0.82rem;
+	font-weight: 600;
+	color: var(--cbfs-summit-accent-dark);
+}
+
+.cbfs-summit__trust-icon {
+	width: 18px;
+	height: 18px;
+}
+
+.cbfs-summit .cbfs-form__button {
+	width: 100%;
+	background: var(--cbfs-summit-accent);
+	border: none;
+	border-radius: 12px;
+	font-family: 'Outfit', system-ui, sans-serif;
+	font-weight: 700;
+	font-size: 1rem;
+	padding: 14px 20px;
+	transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.cbfs-summit .cbfs-form__button:hover:not(:disabled) {
+	background: var(--cbfs-summit-accent-dark);
+	transform: translateY(-1px);
+	box-shadow: 0 10px 24px rgba(14, 165, 233, 0.35);
+}
+
+@media (max-width: 640px) {
+	.cbfs-summit.cbfs-form--layout-modern,
+	.cbfs-summit.cbfs-status--layout-modern {
+		min-height: auto;
+	}
+
+	.cbfs-summit__backdrop {
+		position: relative;
+		height: 40vh;
+		min-height: 220px;
+	}
+
+	.cbfs-summit__panel-wrap {
+		min-height: auto;
+		align-items: flex-start;
+		padding-top: 0;
+	}
+
+	.cbfs-summit__glass {
+		margin-top: -32px;
+		border-radius: 20px 20px 0 0;
+	}
+
+	.cbfs-summit__grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* —— Status pages —— */
+
+.cbfs-summit__glass--status {
+	padding: clamp(28px, 4vw, 40px);
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__title {
+	font-size: clamp(1.35rem, 3vw, 1.75rem);
+	font-weight: 700;
+	color: var(--cbfs-summit-ink);
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__lede,
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__hint {
+	color: var(--cbfs-summit-slate);
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__details {
+	background: rgba(255, 255, 255, 0.72);
+	border: 1px solid rgba(15, 23, 42, 0.1);
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__pending {
+	background: rgba(255, 255, 255, 0.65);
+	border: 1px solid var(--cbfs-summit-border);
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__detail {
+	color: var(--cbfs-error-fg);
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__button {
+	background: var(--cbfs-summit-accent);
+	color: #fff;
+}
+
+.cbfs-summit.cbfs-status--layout-modern .cbfs-status__button:hover {
+	background: var(--cbfs-summit-accent-dark);
+}
+
+.cbfs-summit.cbfs-status--layout-modern.cbfs-status--paid .cbfs-status__title,
+.cbfs-summit.cbfs-status--layout-modern.cbfs-status--pending .cbfs-status__title {
+	color: #047857;
+}
+
+.cbfs-summit.cbfs-status--layout-modern.cbfs-status--cancelled .cbfs-status__title {
+	color: #b45309;
+}
+
+.cbfs-summit.cbfs-status--layout-modern.cbfs-status--error .cbfs-status__title {
+	color: #b42318;
+}
