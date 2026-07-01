@@ -303,3 +303,75 @@
 .cbfs-noir.cbfs-status--layout-modern.cbfs-status--error .cbfs-status__title {
 	color: #f4a5a5;
 }
+
+/* —— Global schedule calendar —— */
+
+.cbfs-noir.cbfs-schedule {
+	--cbfs-noir-bg: #141418;
+	--cbfs-noir-panel: #1c1c22;
+	--cbfs-noir-ink: #f4f0e8;
+	--cbfs-noir-muted: rgba(244, 240, 232, 0.62);
+	--cbfs-noir-gold: #c9a962;
+	--cbfs-noir-border: rgba(255, 255, 255, 0.1);
+
+	--cbfs-schedule-ink: var(--cbfs-noir-ink);
+	--cbfs-schedule-muted: var(--cbfs-noir-muted);
+	--cbfs-schedule-border: var(--cbfs-noir-gold);
+	--cbfs-schedule-event-border: rgba(201, 169, 98, 0.12);
+	--cbfs-schedule-today-bg: rgba(201, 169, 98, 0.1);
+	--cbfs-schedule-bg: var(--cbfs-noir-panel);
+
+	padding: clamp(24px, 4vw, 48px) 20px;
+	background: var(--cbfs-noir-bg);
+	font-family: 'Inter', system-ui, sans-serif;
+	color: var(--cbfs-noir-ink);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__day-heads,
+.cbfs-noir.cbfs-schedule .cbfs-schedule__day-head {
+	border-bottom-color: var(--cbfs-noir-border);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__filter {
+	border-color: var(--cbfs-noir-border);
+	background: var(--cbfs-noir-panel);
+	color: var(--cbfs-noir-ink);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__filter.is-active {
+	background: var(--cbfs-noir-gold);
+	border-color: var(--cbfs-noir-gold);
+	color: #141418;
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__filter:hover:not(.is-active) {
+	background: #24242c;
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__day-head.is-today {
+	border-bottom-color: var(--cbfs-noir-gold);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__nav-btn:hover:not(:disabled) .cbfs-schedule__nav-icon-ring {
+	fill: #24242c;
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__backdrop {
+	background: rgba(10, 10, 12, 0.72);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__sheet {
+	background: var(--cbfs-noir-panel);
+	color: var(--cbfs-noir-ink);
+	box-shadow: 0 -8px 33px rgba(0, 0, 0, 0.45);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__sheet-header {
+	background: var(--cbfs-noir-panel);
+	border-bottom-color: var(--cbfs-noir-border);
+}
+
+.cbfs-noir.cbfs-schedule .cbfs-schedule__sheet-title {
+	font-family: 'Playfair Display', Georgia, serif;
+	color: var(--cbfs-noir-ink);
+}

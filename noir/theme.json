@@ -3,7 +3,7 @@
   "name": "Noir",
   "description": "Dark asymmetric split — moody photography, gold accents, and evening creative-studio atmosphere.",
   "version": "1.0.0",
-  "provides": ["booking-form", "booking-status", "style"],
+  "provides": ["booking-form", "booking-status", "global-schedule", "style"],
   "screenshot": "screenshot.jpg",
   "tags": ["premium"]
 }

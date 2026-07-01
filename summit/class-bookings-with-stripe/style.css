@@ -279,3 +279,75 @@ body.clasbpro-preview-embed:has(.cbfs-summit) {
 .cbfs-summit.cbfs-status--layout-modern.cbfs-status--error .cbfs-status__title {
 	color: #b42318;
 }
+
+/* —— Global schedule calendar —— */
+
+.cbfs-summit.cbfs-schedule {
+	--cbfs-summit-ink: #0f172a;
+	--cbfs-summit-slate: #334155;
+	--cbfs-summit-accent: #0ea5e9;
+	--cbfs-summit-accent-dark: #0284c7;
+	--cbfs-summit-glass: rgba(255, 255, 255, 0.82);
+	--cbfs-summit-border: rgba(255, 255, 255, 0.45);
+
+	--cbfs-schedule-ink: #e2e8f0;
+	--cbfs-schedule-muted: #94a3b8;
+	--cbfs-schedule-border: var(--cbfs-summit-accent);
+	--cbfs-schedule-event-border: rgba(14, 165, 233, 0.14);
+	--cbfs-schedule-today-bg: rgba(14, 165, 233, 0.12);
+	--cbfs-schedule-bg: rgba(30, 41, 59, 0.92);
+
+	padding: clamp(24px, 4vw, 48px) 20px;
+	background: #0f172a;
+	font-family: 'Source Sans 3', system-ui, sans-serif;
+	color: var(--cbfs-schedule-ink);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__day-heads,
+.cbfs-summit.cbfs-schedule .cbfs-schedule__day-head {
+	border-bottom-color: rgba(148, 163, 184, 0.25);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__filter {
+	border-color: rgba(148, 163, 184, 0.35);
+	background: rgba(30, 41, 59, 0.92);
+	color: var(--cbfs-schedule-ink);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__filter.is-active {
+	background: var(--cbfs-summit-accent);
+	border-color: var(--cbfs-summit-accent);
+	color: #0f172a;
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__filter:hover:not(.is-active) {
+	background: rgba(51, 65, 85, 0.92);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__day-head.is-today {
+	border-bottom-color: var(--cbfs-summit-accent);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__nav-btn:hover:not(:disabled) .cbfs-schedule__nav-icon-ring {
+	fill: rgba(51, 65, 85, 0.92);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__backdrop {
+	background: rgba(15, 23, 42, 0.72);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__sheet {
+	background: var(--cbfs-summit-glass);
+	backdrop-filter: blur(12px);
+	color: var(--cbfs-summit-ink);
+	box-shadow: 0 -8px 33px rgba(15, 23, 42, 0.28);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__sheet-header {
+	background: var(--cbfs-summit-glass);
+	border-bottom-color: var(--cbfs-summit-border);
+}
+
+.cbfs-summit.cbfs-schedule .cbfs-schedule__sheet-title {
+	color: var(--cbfs-summit-ink);
+}

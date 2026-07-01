@@ -3,7 +3,7 @@
   "name": "Atelier",
   "description": "Editorial boutique card — warm terracotta tones, serif typography, and crafted workshop styling.",
   "version": "1.0.0",
-  "provides": ["booking-form", "booking-status", "style"],
+  "provides": ["booking-form", "booking-status", "global-schedule", "style"],
   "screenshot": "screenshot.jpg",
   "tags": ["premium"]
 }

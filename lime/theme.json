@@ -3,7 +3,7 @@
   "name": "Lime Checkout",
   "description": "Bright lime two-column checkout — white cards, tab-style header, session panel, and order summary sidebar.",
   "version": "1.0.0",
-  "provides": ["booking-form", "booking-status", "style"],
+  "provides": ["booking-form", "booking-status", "global-schedule", "style"],
   "screenshot": "screenshot.jpg",
   "tags": ["premium"]
 }

@@ -3,7 +3,8 @@
  */
 
 .cbfs-lime.cbfs-form--layout-modern,
-.cbfs-lime.cbfs-status--layout-modern {
+.cbfs-lime.cbfs-status--layout-modern,
+.cbfs-lime.cbfs-schedule {
 	--cbfs-lime-bg: #c8ef3e;
 	--cbfs-lime-ink: #111827;
 	--cbfs-lime-muted: #6b7280;
@@ -299,4 +300,45 @@
 
 .cbfs-lime.cbfs-status--layout-modern.cbfs-status--error .cbfs-status__title {
 	color: #b42318;
+}
+
+/* —— Global schedule calendar —— */
+
+.cbfs-lime.cbfs-schedule {
+	--cbfs-schedule-ink: var(--cbfs-lime-ink);
+	--cbfs-schedule-muted: var(--cbfs-lime-muted);
+	--cbfs-schedule-border: #111827;
+	--cbfs-schedule-event-border: rgba(17, 24, 39, 0.08);
+	--cbfs-schedule-today-bg: rgba(200, 239, 62, 0.22);
+	--cbfs-schedule-bg: var(--cbfs-lime-card);
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__filter.is-active {
+	background: var(--cbfs-lime-ink);
+	border-color: var(--cbfs-lime-ink);
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__filter:hover:not(.is-active) {
+	background: #f9fafb;
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__day-head.is-today {
+	border-bottom-color: var(--cbfs-lime-ink);
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__nav-btn:hover:not(:disabled) .cbfs-schedule__nav-icon-ring {
+	fill: #f9fafb;
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__backdrop {
+	background: rgba(17, 24, 39, 0.45);
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__sheet {
+	border-radius: var(--cbfs-lime-radius) var(--cbfs-lime-radius) 0 0;
+	box-shadow: var(--cbfs-lime-shadow);
+}
+
+.cbfs-lime.cbfs-schedule .cbfs-schedule__sheet-header {
+	border-bottom-color: var(--cbfs-lime-border);
 }

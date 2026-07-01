@@ -6,6 +6,7 @@
   "provides": [
     "booking-form",
     "booking-status",
+    "global-schedule",
     "style"
   ],
   "screenshot": "screenshot.svg",
